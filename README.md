@@ -20,7 +20,6 @@ University of Illinois Urbana-Champaign
 <p>
 <a href="https://robolive-latent2target.github.io/"><img src="assets/badges/btn_website.svg" alt="Project website"></a>
 <a href="https://robolive-latent2target.github.io/assets/paper/robolive.pdf"><img src="assets/badges/btn_paper.svg" alt="Paper"></a>
-<a href="LICENSE"><img src="assets/badges/btn_license.svg" alt="MIT license"></a>
 </p>
 
 <p>
