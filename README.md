@@ -36,7 +36,6 @@ University of Illinois Urbana-Champaign
 
 </div>
 
-> [!IMPORTANT]
 > **The code will be released in this repository before December 15, 2026.** Watch or star the repository to get notified. Videos, interactive results, and the paper are on the [project website](https://robolive-latent2target.github.io/).
 
 <p align="center">
