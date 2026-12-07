@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="158" height="26" viewBox="0 0 158 26">
+<rect x="0.5" y="0.5" width="157" height="25" rx="12.5" fill="#ffffff" stroke="#e6e9ef"/>
+<g transform="translate(15 13)"><circle r="8" fill="#fdecea"/><path d="M-3 -3l6 6M3 -3l-6 6" stroke="#e0452e" stroke-width="1.8" stroke-linecap="round"/></g>
+<text x="29" y="17.2" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#3b4656">No learned policy</text>
+</svg>

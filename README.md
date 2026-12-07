@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>🤖 RoboLive</h1>
+<h1>RoboLive</h1>
 
 <h3>Real-Time Robot Manipulation with Vision Language Models through Latent Grounding</h3>
 
@@ -18,21 +18,21 @@ University of Illinois Urbana-Champaign
 </p>
 
 <p>
-<a href="https://robolive-latent2target.github.io/"><img src="https://img.shields.io/badge/Project-Website-2f5d8f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Project website"></a>
-<a href="https://robolive-latent2target.github.io/assets/paper/robolive.pdf"><img src="https://img.shields.io/badge/Paper-PDF-b31b1b?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Paper"></a>
-<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2f8a62?style=for-the-badge" alt="MIT license"></a>
+<a href="https://robolive-latent2target.github.io/"><img src="assets/badges/btn_website.svg" alt="Project website"></a>
+<a href="https://robolive-latent2target.github.io/assets/paper/robolive.pdf"><img src="assets/badges/btn_paper.svg" alt="Paper"></a>
+<a href="LICENSE"><img src="assets/badges/btn_license.svg" alt="MIT license"></a>
 </p>
 
 <p>
-<img src="https://img.shields.io/badge/✕-No%20code%20generation-e0452e?style=flat-square" alt="No code generation">
-<img src="https://img.shields.io/badge/✕-No%20learned%20policy-e0452e?style=flat-square" alt="No learned policy">
-<img src="https://img.shields.io/badge/✕-No%20VLA%20as%20a%20tool-e0452e?style=flat-square" alt="No VLA as a tool">
-<img src="https://img.shields.io/badge/✕-No%20SAM%203-e0452e?style=flat-square" alt="No SAM 3">
+<img src="assets/badges/no_code.svg" alt="No code generation">
+<img src="assets/badges/no_policy.svg" alt="No learned policy">
+<img src="assets/badges/no_vla.svg" alt="No VLA as a tool">
+<img src="assets/badges/no_sam3.svg" alt="No SAM 3">
 <br>
-<img src="https://img.shields.io/badge/✓-Real%20time%2C%2020%20Hz-2f9e64?style=flat-square" alt="Real time, 20 Hz">
-<img src="https://img.shields.io/badge/✓-Frozen%20Qwen%20VLM-2f9e64?style=flat-square" alt="Frozen Qwen VLM">
-<img src="https://img.shields.io/badge/✓-Zero--shot%20sim%20to%20real-2f9e64?style=flat-square" alt="Zero-shot sim to real">
-<img src="https://img.shields.io/badge/✓-Moving%20objects-2f9e64?style=flat-square" alt="Moving objects">
+<img src="assets/badges/yes_realtime.svg" alt="Real time, 20 Hz">
+<img src="assets/badges/yes_qwen.svg" alt="Frozen Qwen VLM">
+<img src="assets/badges/yes_zeroshot.svg" alt="Zero-shot sim to real">
+<img src="assets/badges/yes_moving.svg" alt="Moving objects">
 </p>
 
 </div>
